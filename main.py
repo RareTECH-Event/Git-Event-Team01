@@ -3,7 +3,7 @@ def main():
         print("選択してください：")
         print("1: 白井")
         print("2: 侃士")
-        print("3: 選択肢3")
+        print("3: 樋上")
         print("q: 終了")
 
         choice = input("> ")
@@ -13,7 +13,7 @@ def main():
         elif choice == "2":
             print("侃士が選ばれました。")
         elif choice == "3":
-            print("選択肢3が選ばれました。")
+            print("樋上が選ばれました。")
         elif choice == "q":
             print("プログラムを終了します。")
             break
